@@ -1,0 +1,21 @@
+{
+  "servers": [
+    {
+      "name": "secondary_server1,secondary_server2,vmw11adms0161",
+      "core_dir": "\\\\oh0co010\\ADMS\\Network Model\\Sync_EO_folder\\sync_system\\servername",
+      "archive_dir": "\\\\oh0co010\\ADMS\\Network Model\\Sync_EO_folder\\sync_system\\servername\\archive"
+    }
+  ],
+  "include_folders": [
+    "\\\\oh0co010\\ADMS\\Network Model\\Sync_EO_folder\\sync_system\\servername\\sync_folder_rename",
+    "\\\\oh0co010\\ADMS\\Network Model\\Sync_EO_folder\\sync_system\\servername\\sync_folder2",
+    "\\\\oh0co010\\ADMS\\Network Model\\Sync_EO_folder\\sync_system\\servername\\sync_folder3",
+    "\\\\oh0co010\\ADMS\\Network Model\\Sync_EO_folder\\sync_system\\servername\\new_folder",
+    "\\\\oh0co010\\ADMS\\Network Model\\Sync_EO_folder\\sync_system\\servername\\new folder1"
+  ],
+  "archive_enabled": true,
+  "sync_window_hours": 9000,
+  "sync_max_workers": 8,
+  "compare_max_workers": 8,
+  "folder_with_parsing": "\\\\oh0co010\\ADMS\\Network Model\\Sync_EO_folder\\sync_system\\servername\\sync_folder3"
+}
